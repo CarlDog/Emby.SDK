@@ -83,7 +83,7 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="YamlDotNet">
-      <Version>11.2.1</Version>
+      <Version>18.1.2</Version>
     </PackageReference>
   </ItemGroup>
   <ItemGroup>
